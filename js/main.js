@@ -8,7 +8,7 @@ function valida() {
         + "ID: " + b + "\n"
         + "Correo: " + c
     )
-
+  }
     function enviar() {
   n1 = parseInt(document.getElementById("n1").value)
     n2 = parseInt(document.getElementById("n2").value)
